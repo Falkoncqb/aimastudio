@@ -100,11 +100,15 @@ function App() {
           </details>
         </div>
       </section>
+      <div className="final-cta">
+        <a className="cta" href="#inscripcion">Acceder al curso con precio de oferta YA! <span aria-hidden="true">→</span></a>
+      </div>
     </main>
     <footer>Aima Studio · Fabricación de letreros <span className="footer-credit">· Sitio web diseñado por <a href="https://fusionia.cl/" target="_blank" rel="noopener noreferrer">Fusionia.cl</a></span></footer>
   </>;
 }
 createRoot(document.getElementById('root')).render(<App />);
+
 
 
 
