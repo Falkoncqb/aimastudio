@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.log
+# Archivos originales de trabajo (el sitio utiliza las versiones de public/media)
+/IMG_8024.MOV
+/Logo Aima Studio - sin fondo-02.png
+# Video generado automáticamente desde media-source/
+/public/media/presentacion.mp4
+/public/media/presentacion.mp4.tmp

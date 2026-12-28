@@ -1,0 +1,116 @@
+import React, { useState } from 'react';
+import { createRoot } from 'react-dom/client';
+import './styles.css';
+
+const initialValues = { name: '', email: '', phone: '' };
+const fields = [
+  { key: 'name', label: 'Nombre completo', placeholder: 'Ej. María González', type: 'text', autocomplete: 'name' },
+  { key: 'email', label: 'Correo electrónico', placeholder: 'tu@correo.com', type: 'email', autocomplete: 'email' },
+  { key: 'phone', label: 'Teléfono', placeholder: '+56 9 1234 5678', type: 'tel', autocomplete: 'tel' },
+];
+function validate(values) {
+  const errors = {};
+  if (values.name.trim().length < 2) errors.name = 'Ingresa tu nombre completo.';
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email.trim())) errors.email = 'Ingresa un correo electrónico válido.';
+  const digits = values.phone.replace(/\D/g, '');
+  if (!/^\+?[\d\s().-]+$/.test(values.phone.trim()) || digits.length < 8 || digits.length > 15) errors.phone = 'Ingresa un teléfono válido (8 a 15 dígitos).';
+  return errors;
+}
+function LeadForm() {
+  const [values, setValues] = useState(initialValues);
+  const [touched, setTouched] = useState({});
+  const [submitted, setSubmitted] = useState(false);
+  const errors = validate(values);
+  function handleSubmit(event) {
+    event.preventDefault();
+    setTouched({ name: true, email: true, phone: true });
+    if (Object.keys(errors).length) {
+      document.getElementById(`field-${Object.keys(errors)[0]}`)?.focus();
+      return;
+    }
+    // Frontend de demostración. En la próxima fase, enviar a la API mediante HTTPS.
+    setSubmitted(true);
+  }
+  return <section className="lead" aria-labelledby="lead-heading" id="inscripcion">
+    <div className="lead-heading title-effect">
+      <h2 id="lead-heading">Comienza tu aprendizaje</h2>
+      <p>Completa tus datos para acceder al curso.</p>
+    </div>
+    {submitted ? <div className="confirmation" role="status">
+      <span className="check" aria-hidden="true">✓</span>
+      <h3>¡Formulario completado!</h3>
+      <p>Esta es una demostración. Tus datos no se han enviado ni almacenado; el acceso al curso estará disponible cuando conectemos el sistema.</p>
+      <button className="secondary-button" onClick={() => setSubmitted(false)}>Volver al formulario</button>
+    </div> : <form onSubmit={handleSubmit} noValidate>
+      {fields.map(field => <div className="form-field" key={field.key}>
+        <label htmlFor={`field-${field.key}`}>{field.label}</label>
+        <input id={`field-${field.key}`} name={field.key} type={field.type} autoComplete={field.autocomplete} placeholder={field.placeholder} value={values[field.key]} maxLength={field.key === 'phone' ? 25 : 150} required aria-invalid={Boolean(touched[field.key] && errors[field.key])} aria-describedby={touched[field.key] && errors[field.key] ? `error-${field.key}` : undefined} onBlur={() => setTouched(previous => ({ ...previous, [field.key]: true }))} onChange={event => setValues(previous => ({ ...previous, [field.key]: event.target.value }))} />
+        {touched[field.key] && errors[field.key] && <p className="error" id={`error-${field.key}`}>{errors[field.key]}</p>}
+      </div>)}
+      <button type="submit" className="cta">Acceder al curso <span aria-hidden="true">→</span></button>
+    </form>}
+  </section>;
+}
+function App() {
+  const [videoError, setVideoError] = useState(false);
+  return <>
+    <header className="brand"><a href="#inicio" aria-label="Aima Studio, inicio"><img src="/media/logo.png" alt="Aima Studio" width="900" height="900" /></a></header>
+    <main id="inicio">
+      <section className="hero" aria-labelledby="course-title">
+        <p className="course-label"><span className="dot" /> Curso online</p>
+        <h1 id="course-title" className="title-effect"><span>Fabricación de</span><span>letreros</span></h1>
+        <p className="subtitle">Aprende a fabricar letreros volumétricos y descubre <strong className="subtitle-highlight">cómo transformar esta habilidad en un negocio.</strong></p>
+      </section>
+      <div className="conversion-layout">
+        <div className="video-stage">
+          <video controls playsInline preload="metadata" poster="/media/poster.jpg" onError={() => setVideoError(true)} aria-label="Video de presentación del curso">
+            <source src="/media/presentacion.mp4" type="video/mp4" />
+            Tu navegador no admite la reproducción de este video.
+          </video>
+          {videoError && <p className="video-error">No se pudo reproducir el video directamente. <a href="/media/presentacion.mp4" download>Descargar el video.</a></p>}
+        </div>
+        <LeadForm />
+      </div>
+      <section className="launch-offer" aria-labelledby="offer-title">
+        <div className="title-effect offer-title">
+          <p className="offer-original"><del>$150 USD</del></p>
+          <h2 id="offer-title"><span className="offer-now">Ahora</span> <span className="offer-amount">$80 <span className="offer-currency">USD</span></span></h2>
+          <p className="offer-launch">Precio de lanzamiento</p>
+        </div>
+        <p className="offer-local">Puedes pagar en tu moneda local</p>
+      </section>
+      <section className="example" aria-labelledby="example-heading">
+        <img className="example-image" src="/media/letreros.png" alt="Ejemplo ilustrativo de fabricación de un letrero volumétrico metálico con iluminación LED en un taller" loading="lazy" />
+        <div className="example-copy"><h2 id="example-heading">Del taller a tu propio negocio.</h2><p>Conoce el mundo de los letreros volumétricos, desde su fabricación hasta las oportunidades comerciales que ofrece esta especialidad.</p><a href="#inscripcion" className="text-link">Quiero acceder al curso <span aria-hidden="true">→</span></a></div>
+      </section>
+      <section className="faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Preguntas frecuentes</h2>
+        <div className="faq-list">
+          <details className="faq-item">
+            <summary>Acceso al curso <span className="faq-icon" aria-hidden="true" /></summary>
+            <div className="faq-answer"><p>El acceso al curso es de por vida, una vez confirmado tu pago.</p></div>
+          </details>
+          <details className="faq-item">
+            <summary>Medios de pago <span className="faq-icon" aria-hidden="true" /></summary>
+            <div className="faq-answer"><p>Tarjeta de crédito o débito.</p></div>
+          </details>
+          <details className="faq-item">
+            <summary>Garantía <span className="faq-icon" aria-hidden="true" /></summary>
+            <div className="faq-answer" />
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>Aima Studio · Fabricación de letreros <span className="footer-credit">· Sitio web diseñado por <a href="https://fusionia.cl/" target="_blank" rel="noopener noreferrer">Fusionia.cl</a></span></footer>
+  </>;
+}
+createRoot(document.getElementById('root')).render(<App />);
+
+
+
+
+
+
+
+
+

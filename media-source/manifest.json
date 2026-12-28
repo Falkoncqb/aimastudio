@@ -1,0 +1,12 @@
+{
+  "filename": "presentacion.mp4",
+  "size": 44629944,
+  "sha256": "048cc6c3f28c3ed226eb139d6cea55bb6e30d7bd431f6e9e010fc4f1ecc74f9f",
+  "parts": [
+    "presentacion.part-01.bin",
+    "presentacion.part-02.bin",
+    "presentacion.part-03.bin",
+    "presentacion.part-04.bin",
+    "presentacion.part-05.bin"
+  ]
+}
