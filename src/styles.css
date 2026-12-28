@@ -79,3 +79,9 @@
 
 /* Tipografía contemporánea para las llamadas a la acción. */
 .cta{font-family:'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif;font-weight:750;letter-spacing:.025em}
+
+/* Video vertical: mantiene el encuadre original (9:16), sin barras ni rellenos. */
+.conversion-layout .video-stage{width:min(100%,420px);padding:0;border:0;background:transparent;overflow:hidden;margin-inline:auto}
+.conversion-layout .video-stage video{display:block;width:100%;max-width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:9 / 16;object-fit:contain;background:transparent}
+@media(min-width:768px){.conversion-layout .video-stage{width:min(100%,330px);justify-self:center;margin-inline:auto}}
+@media(max-width:600px){.conversion-layout .video-stage{width:100%;max-width:420px}}
