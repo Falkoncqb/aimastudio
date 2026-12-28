@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles.css';
 
@@ -53,6 +53,23 @@ function LeadForm() {
     </form>}
   </section>;
 }
+function SiteFooter() {
+  const termsDialog = useRef(null);
+  function openTerms() { termsDialog.current?.showModal(); }
+  function closeTerms() { termsDialog.current?.close(); }
+  return <>
+    <footer>
+      Aima Studio · Fabricación de letreros <span className="footer-credit">· Sitio web diseñado por <a href="https://fusionia.cl/" target="_blank" rel="noopener noreferrer">Fusionia.cl</a> <span className="footer-separator" aria-hidden="true">·</span> <button type="button" className="terms-link" onClick={openTerms} aria-haspopup="dialog">Términos y condiciones</button></span>
+    </footer>
+    <dialog ref={termsDialog} className="terms-dialog" aria-labelledby="terms-title" onClick={(event) => { if (event.target === event.currentTarget) closeTerms(); }}>
+      <div className="terms-content">
+        <h2 id="terms-title">Términos y condiciones</h2>
+        <p>Contenido pendiente de revisión y aprobación.</p>
+        <button type="button" className="cta terms-close" onClick={closeTerms} autoFocus>Cerrar</button>
+      </div>
+    </dialog>
+  </>;
+}
 function App() {
   const [videoError, setVideoError] = useState(false);
   return <>
@@ -106,10 +123,11 @@ function App() {
         <a className="cta" href="#inscripcion">Acceder al curso con precio de oferta YA! <span aria-hidden="true">→</span></a>
       </div>
     </main>
-    <footer>Aima Studio · Fabricación de letreros <span className="footer-credit">· Sitio web diseñado por <a href="https://fusionia.cl/" target="_blank" rel="noopener noreferrer">Fusionia.cl</a></span></footer>
+    <SiteFooter />
   </>;
 }
 createRoot(document.getElementById('root')).render(<App />);
+
 
 
 

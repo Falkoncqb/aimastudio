@@ -85,3 +85,15 @@
 .conversion-layout .video-stage video{display:block;width:100%;max-width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:9 / 16;object-fit:contain;background:transparent}
 @media(min-width:768px){.conversion-layout .video-stage{width:min(100%,330px);justify-self:center;margin-inline:auto}}
 @media(max-width:600px){.conversion-layout .video-stage{width:100%;max-width:420px}}
+
+/* Términos y condiciones: enlace en el footer y ventana modal accesible. */
+.terms-link{display:inline-block;border:0;padding:0;background:none;color:#fff;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.terms-link:hover{color:var(--yellow)}
+.footer-separator{margin-inline:5px}
+.terms-dialog{width:min(100% - 32px,560px);max-height:85vh;overflow:auto;margin:auto;padding:0;background:#262626;color:#fff;border:1px solid #ffffff80;border-radius:14px;box-shadow:0 18px 60px #0008}
+.terms-dialog::backdrop{background:#000b;backdrop-filter:blur(4px)}
+.terms-content{padding:28px}
+.terms-content h2{font-size:clamp(22px,4vw,28px);line-height:1.15;margin:0 0 20px;letter-spacing:-.025em}
+.terms-content p{font-size:15px;line-height:1.65;color:#dadada;margin:0 0 24px}
+.terms-close.cta{max-width:200px;margin:24px auto 0;height:48px}
+@media(max-width:480px){.terms-content{padding:22px}.footer-separator{margin-inline:3px}.terms-link{margin-top:6px}}
