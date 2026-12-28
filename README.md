@@ -31,3 +31,7 @@ npm run preview
 El formulario valida los datos y presenta una confirmación de demostración. No realiza peticiones, no guarda datos en el navegador, no da acceso real al curso y no conecta directamente con la base de datos. Para producción se deberá implementar una API segura que valide los datos nuevamente, almacene los registros en MySQL y controle el acceso al curso. El video de prueba se puede volver a codificar a un bitrate menor y mayor resolución antes de publicar.
 
 
+
+## GitHub Pages
+
+En Settings → Pages → Build and deployment, seleccionar `GitHub Actions` como Source. El workflow `.github/workflows/deploy.yml` compila React, reconstruye el video y publica `dist/` de manera automática tras cada push a main. En caso de activar Pages después del primer push, ejecutar el workflow manualmente desde Actions. La URL prevista es https://falkoncqb.github.io/aimastudio/.

@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles.css';
 
+const mediaUrl = (name) => `${import.meta.env.BASE_URL}media/${name}`;
+
 const initialValues = { name: '', email: '', phone: '' };
 const fields = [
   { key: 'name', label: 'Nombre completo', placeholder: 'Ej. María González', type: 'text', autocomplete: 'name' },
@@ -54,7 +56,7 @@ function LeadForm() {
 function App() {
   const [videoError, setVideoError] = useState(false);
   return <>
-    <header className="brand"><a href="#inicio" aria-label="Aima Studio, inicio"><img src="/media/logo.png" alt="Aima Studio" width="900" height="900" /></a></header>
+    <header className="brand"><a href="#inicio" aria-label="Aima Studio, inicio"><img src={mediaUrl('logo.png')} alt="Aima Studio" width="900" height="900" /></a></header>
     <main id="inicio">
       <section className="hero" aria-labelledby="course-title">
         <p className="course-label"><span className="dot" /> Curso online</p>
@@ -63,11 +65,11 @@ function App() {
       </section>
       <div className="conversion-layout">
         <div className="video-stage">
-          <video controls playsInline preload="metadata" poster="/media/poster.jpg" onError={() => setVideoError(true)} aria-label="Video de presentación del curso">
-            <source src="/media/presentacion.mp4" type="video/mp4" />
+          <video controls playsInline preload="metadata" poster={mediaUrl('poster.jpg')} onError={() => setVideoError(true)} aria-label="Video de presentación del curso">
+            <source src={mediaUrl('presentacion.mp4')} type="video/mp4" />
             Tu navegador no admite la reproducción de este video.
           </video>
-          {videoError && <p className="video-error">No se pudo reproducir el video directamente. <a href="/media/presentacion.mp4" download>Descargar el video.</a></p>}
+          {videoError && <p className="video-error">No se pudo reproducir el video directamente. <a href={mediaUrl('presentacion.mp4')} download>Descargar el video.</a></p>}
         </div>
         <LeadForm />
       </div>
@@ -80,7 +82,7 @@ function App() {
         <p className="offer-local">Puedes pagar en tu moneda local</p>
       </section>
       <section className="example" aria-labelledby="example-heading">
-        <img className="example-image" src="/media/letreros.png" alt="Ejemplo ilustrativo de fabricación de un letrero volumétrico metálico con iluminación LED en un taller" loading="lazy" />
+        <img className="example-image" src={mediaUrl('letreros.png')} alt="Ejemplo ilustrativo de fabricación de un letrero volumétrico metálico con iluminación LED en un taller" loading="lazy" />
         <div className="example-copy"><h2 id="example-heading">Del taller a tu propio negocio.</h2><p>Conoce el mundo de los letreros volumétricos, desde su fabricación hasta las oportunidades comerciales que ofrece esta especialidad.</p><a href="#inscripcion" className="text-link">Quiero acceder al curso <span aria-hidden="true">→</span></a></div>
       </section>
       <section className="faq" aria-labelledby="faq-heading">
@@ -108,6 +110,7 @@ function App() {
   </>;
 }
 createRoot(document.getElementById('root')).render(<App />);
+
 
 
 
