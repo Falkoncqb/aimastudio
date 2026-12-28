@@ -35,3 +35,5 @@ El formulario valida los datos y presenta una confirmación de demostración. No
 ## GitHub Pages
 
 En Settings → Pages → Build and deployment, seleccionar `GitHub Actions` como Source. El workflow `.github/workflows/deploy.yml` compila React, reconstruye el video y publica `dist/` de manera automática tras cada push a main. En caso de activar Pages después del primer push, ejecutar el workflow manualmente desde Actions. La URL prevista es https://falkoncqb.github.io/aimastudio/.
+
+**Importante:** este proyecto usa React y Vite: mantener activo únicamente el workflow de publicación `deploy.yml`. El workflow de Jekyll queda archivado en `.github/legacy-workflows/` para evitar despliegues simultáneos que sobrescriban el sitio.
