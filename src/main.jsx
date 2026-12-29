@@ -261,6 +261,19 @@ function OfferPage() {
         <h1 id="second-offer-title">CURSO ONLINE DE<br />FABRICACIÓN DE LETREROS</h1>
         <p className="offer-page-subtitle"><strong>Aprende a fabricar, armar e iluminar tus propios letreros y comienza a desarrollar nuevas oportunidades de negocio.</strong></p>
         <a className="cta offer-buy" href="https://pay.hotmart.com/J108980714M?off=80j43lea&bid=1798481531863">Comprar aquí <span aria-hidden="true">→</span></a>
+        <section className="limited-slots" aria-labelledby="limited-slots-heading">
+          <h2 id="limited-slots-heading">Cupos limitados</h2>
+          <div className="slots-label"><strong>25 de 30 cupos ocupados</strong><span>5 disponibles</span></div>
+          <progress className="slots-progress" value={25} max={30} aria-label="Cupos ocupados: 25 de 30">25 de 30</progress>
+        </section>
+        <section className="launch-offer offer-checkout-price" aria-labelledby="checkout-price-title">
+          <div className="title-effect offer-title">
+            <p className="offer-original"><del>$150 USD</del></p>
+            <h2 id="checkout-price-title"><span className="offer-now">Ahora</span> <span className="offer-amount">$80 <span className="offer-currency">USD</span></span></h2>
+            <p className="offer-launch">Precio de lanzamiento</p>
+          </div>
+          <p className="offer-local">Puedes pagar en tu moneda local</p>
+        </section>
       </section>
       <section className="offer-benefits" aria-labelledby="offer-benefits-heading">
         <h2 id="offer-benefits-heading" className="title-effect">¿Por qué elegir este curso?</h2>
