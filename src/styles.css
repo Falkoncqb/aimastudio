@@ -102,4 +102,8 @@
 .lifetime-access{color:#fff;text-align:center;font-size:14px;font-weight:600;line-height:1.5;margin:12px 0 0}
 
 /* Distintivo de oferta sobre el video. */
-.video-discount{position:absolute;z-index:2;top:12px;right:12px;padding:7px 11px;border:1px solid #ffdc64;border-radius:7px;background:#966900;color:#fff;font-size:clamp(12px,2vw,14px);font-weight:800;line-height:1.15;letter-spacing:.045em;box-shadow:0 3px 12px #0005;text-shadow:0 1px 2px #604000;pointer-events:none}
+.video-discount{position:absolute;z-index:2;top:0;right:12px;transform:translateY(-50%);padding:7px 11px;border:1px solid #ffdc64;border-radius:7px;background:#966900;color:#fff;font-size:clamp(12px,2vw,14px);font-weight:800;line-height:1.15;letter-spacing:.045em;box-shadow:0 3px 12px #0005;text-shadow:0 1px 2px #604000;pointer-events:none}
+
+/* Permite que el distintivo sobresalga sin perder las esquinas del video. */
+.conversion-layout .video-stage{overflow:visible}
+.conversion-layout .video-stage video{border-radius:inherit}
