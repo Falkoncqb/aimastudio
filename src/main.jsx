@@ -176,6 +176,77 @@ function App() {
     <SiteFooter />
   </>;
 }
+const enrollmentBenefits = [
+  {
+    "title": "Aprendizaje práctico",
+    "description": "Aprende a preparar, fabricar, ensamblar e iluminar diferentes tipos de letreros."
+  },
+  {
+    "title": "Acceso de por vida",
+    "description": "Podrás ingresar al contenido cuando quieras y volver a revisar las clases todas las veces que necesites."
+  },
+  {
+    "title": "Una inversión con potencial de recuperación rápida",
+    "description": "Dependiendo de tus costos y de los proyectos que consigas, podrías recuperar el valor del curso con solo uno o dos trabajos."
+  },
+  {
+    "title": "Acceso a una comunidad de más de 150 personas",
+    "description": "Ingresa a nuestro grupo de WhatsApp del rubro publicitario, comparte tus trabajos, intercambia experiencias y aprende junto a otros fabricantes."
+  },
+  {
+    "title": "Asesoría directa durante un mes",
+    "description": "Tendrás un mes para realizar consultas y aclarar tus dudas directamente conmigo."
+  }
+];
+const courseModules = [
+  {
+    "title": "MÓDULO 1. Introducción y fundamentos",
+    "description": "Conoce las herramientas, materiales, adhesivos, cortadores, elementos de protección personal, iluminación LED y fuentes de poder que utilizamos en la fabricación.",
+    "alt": "Herramientas e iluminación LED para letreros",
+    "image": "https://images.openai.com/static-rsc-4/XHfamrdjstHoKayyPpfw6GYdkN7Zigl8R9n2B8Np_1wi39TIrAmC1BjaHgsktgNmnkDXQrs-zMpZbCxatNUKcLL6Abpei5DLINf10ho_YwHjqXeGArQ7BU93srZuU0IEtTcvyD8_ugI4P7IVwutCJJw5IocbcnIY359mic9drzk?purpose=inline"
+  },
+  {
+    "title": "MÓDULO 2. Preparación de archivos",
+    "description": "Aprende cómo preparar, organizar y adaptar los archivos digitales para llevar tus diseños a la fabricación.",
+    "alt": "Preparación y diseño digital de un letrero",
+    "image": "https://images.openai.com/static-rsc-4/2-D5QD2NAtrxUHoX8pwMTCMwZEffRoBBSu64IlNJ6Y5gSJ1vrGmq5iCnjZ6JhxVatph9h-xQoj7HqQ8bVgVmIeSO2vNaG2B0i7xVtUlZcQMomQrN9kRPcNmEZ8l3hV-jFKx0NkLHhDCCo8GLgoqEQD9oIsA9DRLpFahfnMOEdWM?purpose=inline"
+  },
+  {
+    "title": "MÓDULO 3. Letras volumétricas de acrílico",
+    "description": "Aprende el proceso de armado, fabricación e iluminación de letras volumétricas.",
+    "alt": "Letras volumétricas iluminadas",
+    "image": "https://images.openai.com/static-rsc-4/rJY28c2mTgfGZflHXimbOX2vJCoYrGiZU2MtLReIZ-W4Urpxjh1bWLaqdO6kNwnafgCydRG5-PkavoVz5GOha6ZR9O8-8BP7plQd7tzuTOoSGnBnUyoRLwhmaVAVv7Inni5khiFDoMkug6yHdUZJIekYgjEGsTSIEQEH2Hc3TrA?purpose=inline"
+  },
+  {
+    "title": "MÓDULO 4. Caja de luz de acrílico",
+    "description": "Aprende a fabricar, ensamblar e iluminar cajas de luz utilizando acrílico.",
+    "alt": "Caja de luz de acrílico",
+    "image": "https://images.openai.com/static-rsc-4/3R8OLQTgBRPDRoGkz5LxkUMulTvdlJydJxGA3TiFhomkp78IQhln6G3_yIzDcggHS5ZKaS-N5WR4toyBgAplVl2Pi-zyYp9d4IKNjPU2nAUK_f4uMnrMMlXR0-bBpyciXnx9hwGLcZ1ZtBz2eAHfri2jhe2VSPGNDJEeaZDBUPg?purpose=inline"
+  },
+  {
+    "title": "MÓDULO 5. Caja de luz de aluminio compuesto",
+    "description": "Conoce el proceso de fabricación, armado e iluminación de cajas de luz utilizando aluminio compuesto (ACM).",
+    "alt": "Caja de luz publicitaria",
+    "image": "https://images.openai.com/static-rsc-4/nm2lL84342g68W_AhtekCCMlI8HBF1f9U3Cx-4-H8o9fBsOWslm1NL31lj00M-aSPSnvZryDqk0bVA-uNivcbEvA6DnbELa0l6gGqkdSFliQ4GGV6ivRlWe1eHfVHlvNFQ4uXDLouuTf29IGw9iTXv9yW0kSJXPpqj6WBml0-ak?purpose=inline"
+  },
+  {
+    "title": "MÓDULO 6. Neón LED de primera generación",
+    "description": "Aprende técnicas de fabricación y armado de letreros con neón LED.",
+    "alt": "Letrero de neón LED",
+    "image": "https://images.openai.com/static-rsc-4/Rj7jaQcZpq9XTz8zjr1D_2WlaHmCJC0xVpcIQj1r2yi2oAyHYILe4uc4666EcIIqXvWs1CNo2JChDyXa59kwZcHYqZMvviYbdBybz18ceKEnAumrTwvnAnS-ejwknnWAkMD-6spGjKepd6BmiJLwsxB44xYHsDfycQsOi33ANWw?purpose=inline"
+  }
+];
+
+function CourseModule({ module }) {
+  const [imageAvailable, setImageAvailable] = useState(true);
+  return <article className="course-module">
+    {imageAvailable && <img src={module.image} alt={module.alt} loading="lazy" decoding="async" onError={() => setImageAvailable(false)} />}
+    <div className="course-module-copy">
+      <h3>{module.title}</h3>
+      <p>{module.description}</p>
+    </div>
+  </article>;
+}
 function OfferPage() {
   return <>
     <header className="brand"><a href="./" aria-label="Aima Studio, inicio"><img src={mediaUrl('logo.png')} alt="Aima Studio" width="900" height="900" /></a></header>
@@ -200,6 +271,22 @@ function OfferPage() {
           <p className="offer-benefits-goal"><strong>El objetivo es que no dependas de un solo producto, sino que tengas los conocimientos necesarios para ampliar tus posibilidades de fabricación y ofrecer más soluciones a tus clientes.</strong></p>
         </div>
         <a className="cta offer-buy offer-buy-secondary" href="https://pay.hotmart.com/J108980714M?off=80j43lea&bid=1798481531863">ACCEDER CON OFERTA DE LANZAMIENTO <span aria-hidden="true">→</span></a>
+      </section>
+      <section className="offer-benefits enrollment-benefits" aria-labelledby="enrollment-heading">
+        <h2 id="enrollment-heading" className="title-effect">¿Qué obtendrás al inscribirte?</h2>
+        <div className="offer-benefits-copy enrollment-list">
+          {enrollmentBenefits.map(benefit => <article key={benefit.title} className="enrollment-benefit">
+            <h3>{benefit.title}</h3>
+            <p>{benefit.description}</p>
+          </article>)}
+        </div>
+      </section>
+      <section className="offer-benefits course-content" aria-labelledby="course-content-heading">
+        <h2 id="course-content-heading" className="title-effect">Contenido del curso</h2>
+        <p className="offer-benefits-copy course-content-intro"><strong>6 módulos diseñados para llevarte desde los fundamentos hasta la fabricación de diferentes tipos de letreros.</strong></p>
+        <div className="course-module-list offer-benefits-copy">
+          {courseModules.map(module => <CourseModule key={module.title} module={module} />)}
+        </div>
       </section>
     </main>
     <SiteFooter />
