@@ -108,16 +108,41 @@ function App() {
         <h2 id="faq-heading">Preguntas frecuentes</h2>
         <div className="faq-list">
           <details className="faq-item">
-            <summary>Acceso al curso <span className="faq-icon" aria-hidden="true" /></summary>
-            <div className="faq-answer"><p>El acceso al curso es de por vida, una vez confirmado tu pago.</p></div>
+            <summary>¿Puedo comprar el curso desde cualquier parte del mundo? <span className="faq-icon" aria-hidden="true" /></summary>
+            <div className="faq-answer">
+              <p>¡Por supuesto! El curso está alojado en una plataforma online que permite realizar la compra y acceder al contenido desde cualquier lugar del mundo, siempre que tengas conexión a internet y un medio de pago compatible.</p>
+            </div>
           </details>
           <details className="faq-item">
-            <summary>Medios de pago <span className="faq-icon" aria-hidden="true" /></summary>
-            <div className="faq-answer"><p>Tarjeta de crédito o débito.</p></div>
+            <summary>¿Necesito tener una CNC Router o láser CO2 para comenzar? <span className="faq-icon" aria-hidden="true" /></summary>
+            <div className="faq-answer">
+              <p>No. Tener maquinaria propia no es un requisito para comenzar. Actualmente existen muchas empresas que ofrecen servicios de corte y fabricación de piezas.</p>
+              <p>Mi recomendación es comenzar aprendiendo, desarrollar tus primeros proyectos y, a medida que crezcas, invertir en tu propia maquinaria. No necesitas tener todo desde el primer día.</p>
+            </div>
           </details>
           <details className="faq-item">
-            <summary>Garantía <span className="faq-icon" aria-hidden="true" /></summary>
-            <div className="faq-answer" />
+            <summary>¿Necesito experiencia previa? <span className="faq-icon" aria-hidden="true" /></summary>
+            <div className="faq-answer">
+              <p>No necesitas experiencia. El curso está pensado tanto para principiantes como para personas que ya trabajan en el rubro. Te mostraré los materiales, herramientas, técnicas de fabricación, consejos y procesos que utilizamos para desarrollar nuestros proyectos.</p>
+            </div>
+          </details>
+          <details className="faq-item">
+            <summary>¿Cuánto tiempo tendré acceso al curso? <span className="faq-icon" aria-hidden="true" /></summary>
+            <div className="faq-answer">
+              <p>Tendrás acceso de por vida al contenido adquirido, por lo que podrás revisar las clases y avanzar a tu propio ritmo.</p>
+            </div>
+          </details>
+          <details className="faq-item">
+            <summary>¿Las clases son en vivo? <span className="faq-icon" aria-hidden="true" /></summary>
+            <div className="faq-answer">
+              <p>No. Es un curso 100% online y pregrabado. Puedes comenzar cuando quieras, avanzar a tu ritmo y repetir las clases cuantas veces necesites.</p>
+            </div>
+          </details>
+          <details className="faq-item">
+            <summary>¿Tendré acompañamiento si tengo dudas? <span className="faq-icon" aria-hidden="true" /></summary>
+            <div className="faq-answer">
+              <p>Sí. Al inscribirte tendrás un mes de asesoría directa conmigo y acceso a nuestra comunidad de WhatsApp, donde podrás compartir experiencias y aprender junto a otros integrantes del rubro.</p>
+            </div>
           </details>
         </div>
       </section>
