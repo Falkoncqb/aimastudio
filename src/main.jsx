@@ -171,6 +171,13 @@ function App() {
           <a href="#inscripcion" className="text-link">Da el siguiente paso y comienza a fabricar tus propios letreros. <span aria-hidden="true">→</span></a>
         </div>
       </section>
+      <section className="founder" aria-labelledby="founder-heading">
+        <h2 id="founder-heading" className="title-effect founder-title">
+          <span>Soy DANIEL MEDINA</span>
+          <span className="founder-detail">Diseñador de profesión,</span>
+          <span className="founder-detail">CEO y fundador de AIMASTUDIO</span>
+        </h2>
+      </section>
     </main>
     <SiteFooter />
   </>;
