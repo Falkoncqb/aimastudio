@@ -191,6 +191,15 @@ function OfferPage() {
         <p className="offer-page-subtitle"><strong>Aprende a fabricar, armar e iluminar tus propios letreros y comienza a desarrollar nuevas oportunidades de negocio.</strong></p>
         <a className="cta offer-buy" href="https://pay.hotmart.com/J108980714M?off=80j43lea&bid=1798481531863">Comprar aquí <span aria-hidden="true">→</span></a>
       </section>
+      <section className="offer-benefits" aria-labelledby="offer-benefits-heading">
+        <h2 id="offer-benefits-heading" className="title-effect">¿Por qué elegir este curso?</h2>
+        <div className="offer-benefits-copy">
+          <p>En internet puedes encontrar cursos que se enfocan únicamente en la fabricación de letras volumétricas. Nosotros quisimos ir más allá.</p>
+          <p>Creamos una formación mucho más completa, donde aprenderás a fabricar diferentes tipos de letreros publicitarios: letras volumétricas, cajas de luz de acrílico, cajas de luz de aluminio compuesto y neón LED.</p>
+          <p>Además, aprenderás a preparar los archivos digitales, seleccionar materiales, utilizar herramientas y aplicar técnicas de armado e iluminación.</p>
+          <p className="offer-benefits-goal"><strong>El objetivo es que no dependas de un solo producto, sino que tengas los conocimientos necesarios para ampliar tus posibilidades de fabricación y ofrecer más soluciones a tus clientes.</strong></p>
+        </div>
+      </section>
     </main>
     <SiteFooter />
   </>;

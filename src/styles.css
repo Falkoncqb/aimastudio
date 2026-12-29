@@ -159,3 +159,11 @@
 .offer-cutout{width:min(100%,350px);aspect-ratio:560/480;overflow:hidden}
 .offer-photo .offer-cutout img{width:100%;height:auto;clip-path:polygon(0.00% 0.00%,89.11% 0.00%,89.11% 42.97%,87.14% 46.38%,83.75% 48.16%,78.04% 50.07%,76.79% 51.71%,73.04% 51.84%,70.00% 53.34%,67.32% 54.30%,66.79% 56.62%,55.18% 58.25%,50.36% 50.75%,29.29% 53.75%,26.07% 62.48%,12.32% 64.80%,10.54% 62.62%,11.07% 59.35%,9.46% 58.94%,8.57% 58.66%,9.11% 56.48%,9.64% 53.34%,0.00% 53.21%);display:block}
 @media(max-width:600px){.offer-cutout{width:min(100%,300px)}}
+
+/* Beneficios de la formación debajo del botón de compra. */
+.offer-benefits{max-width:700px;margin:58px auto 0;padding:0 4px;text-align:left}
+.offer-benefits h2.title-effect{max-width:610px;text-align:center;font-size:clamp(30px,5vw,46px);line-height:1.08;margin:0 auto 28px;padding:6px 0;text-wrap:balance}
+.offer-benefits-copy{color:#f7f7f5;font-family:'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif;font-size:clamp(15px,2.2vw,18px);line-height:1.7}
+.offer-benefits-copy p{margin:0 0 18px}
+.offer-benefits-copy .offer-benefits-goal{color:var(--yellow);margin:25px 0 0;font-weight:750}
+@media(max-width:600px){.offer-benefits{margin-top:44px}.offer-benefits h2.title-effect{margin-bottom:22px}.offer-benefits-copy p{margin-bottom:16px}}
