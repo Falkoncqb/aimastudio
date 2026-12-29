@@ -83,6 +83,7 @@ function App() {
       </section>
       <div className="conversion-layout">
         <div className="video-stage">
+          <span className="video-discount">48% OFF</span>
           <video controls playsInline preload="metadata" poster={mediaUrl('poster.jpg')} onError={() => setVideoError(true)} aria-label="Video de presentación del curso">
             <source src={mediaUrl('presentacion.mp4')} type="video/mp4" />
             Tu navegador no admite la reproducción de este video.
