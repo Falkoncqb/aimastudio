@@ -287,6 +287,7 @@ function OfferPage() {
         <div className="course-module-list offer-benefits-copy">
           {courseModules.map(module => <CourseModule key={module.title} module={module} />)}
         </div>
+        <a className="cta offer-buy" href="https://pay.hotmart.com/J108980714M?off=80j43lea&bid=1798481531863">Comprar aquí <span aria-hidden="true">→</span></a>
       </section>
     </main>
     <SiteFooter />
