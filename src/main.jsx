@@ -21,7 +21,6 @@ function validate(values) {
 function LeadForm() {
   const [values, setValues] = useState(initialValues);
   const [touched, setTouched] = useState({});
-  const [submitted, setSubmitted] = useState(false);
   const errors = validate(values);
   function handleSubmit(event) {
     event.preventDefault();
@@ -31,19 +30,14 @@ function LeadForm() {
       return;
     }
     // Frontend de demostración. En la próxima fase, enviar a la API mediante HTTPS.
-    setSubmitted(true);
+    window.location.assign(new URL('oferta.html', window.location.href));
   }
   return <section className="lead" aria-labelledby="lead-heading" id="inscripcion">
     <div className="lead-heading title-effect">
       <h2 id="lead-heading">Comienza tu aprendizaje</h2>
       <p>Completa tus datos para acceder al curso.</p>
     </div>
-    {submitted ? <div className="confirmation" role="status">
-      <span className="check" aria-hidden="true">✓</span>
-      <h3>¡Formulario completado!</h3>
-      <p>Esta es una demostración. Tus datos no se han enviado ni almacenado; el acceso al curso estará disponible cuando conectemos el sistema.</p>
-      <button className="secondary-button" onClick={() => setSubmitted(false)}>Volver al formulario</button>
-    </div> : <form onSubmit={handleSubmit} noValidate>
+    <form onSubmit={handleSubmit} noValidate>
       {fields.map(field => <div className="form-field" key={field.key}>
         <label htmlFor={`field-${field.key}`}>{field.label}</label>
         <input id={`field-${field.key}`} name={field.key} type={field.type} autoComplete={field.autocomplete} placeholder={field.placeholder} value={values[field.key]} maxLength={field.key === 'phone' ? 25 : 150} required aria-invalid={Boolean(touched[field.key] && errors[field.key])} aria-describedby={touched[field.key] && errors[field.key] ? `error-${field.key}` : undefined} onBlur={() => setTouched(previous => ({ ...previous, [field.key]: true }))} onChange={event => setValues(previous => ({ ...previous, [field.key]: event.target.value }))} />
@@ -51,7 +45,7 @@ function LeadForm() {
       </div>)}
       <button type="submit" className="cta">Acceder al curso <span aria-hidden="true">→</span></button>
       <p className="lifetime-access">Acceso para siempre</p>
-    </form>}
+    </form>
   </section>;
 }
 function SiteFooter() {
@@ -182,7 +176,24 @@ function App() {
     <SiteFooter />
   </>;
 }
-createRoot(document.getElementById('root')).render(<App />);
+function OfferPage() {
+  return <>
+    <header className="brand"><a href="./" aria-label="Aima Studio, inicio"><img src={mediaUrl('logo.png')} alt="Aima Studio" width="900" height="900" /></a></header>
+    <main className="offer-page" aria-labelledby="second-offer-title">
+      <section className="offer-intro">
+        <div className="title-effect offer-photo">
+          <img src={mediaUrl('oferta-curso.jpg')} alt="Daniel Medina fabricando una letra volumétrica en su taller" width="768" height="1338" />
+        </div>
+        <p className="course-label offer-page-label"><span className="dot" /> Oferta de lanzamiento</p>
+        <h1 id="second-offer-title">CURSO ONLINE DE<br />FABRICACIÓN DE LETREROS</h1>
+        <p className="offer-page-subtitle"><strong>Aprende a fabricar, armar e iluminar tus propios letreros y comienza a desarrollar nuevas oportunidades de negocio.</strong></p>
+      </section>
+    </main>
+    <SiteFooter />
+  </>;
+}
+const root = document.getElementById('root');
+createRoot(root).render(root.dataset.page === 'oferta' ? <OfferPage /> : <App />);
 
 
 

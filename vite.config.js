@@ -1,4 +1,15 @@
 import { defineConfig } from 'vite';
+import { resolve } from 'node:path';
 
-// Rutas relativas para el sitio raíz, GitHub Pages y otros hostings estáticos.
-export default defineConfig({ base: './' });
+// Entradas estáticas y rutas relativas para GitHub Pages y cPanel.
+export default defineConfig({
+  base: './',
+  build: {
+    rollupOptions: {
+      input: {
+        main: resolve(import.meta.dirname, 'index.html'),
+        oferta: resolve(import.meta.dirname, 'oferta.html'),
+      },
+    },
+  },
+});
