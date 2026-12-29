@@ -199,6 +199,7 @@ function OfferPage() {
           <p>Además, aprenderás a preparar los archivos digitales, seleccionar materiales, utilizar herramientas y aplicar técnicas de armado e iluminación.</p>
           <p className="offer-benefits-goal"><strong>El objetivo es que no dependas de un solo producto, sino que tengas los conocimientos necesarios para ampliar tus posibilidades de fabricación y ofrecer más soluciones a tus clientes.</strong></p>
         </div>
+        <a className="cta offer-buy offer-buy-secondary" href="https://pay.hotmart.com/J108980714M?off=80j43lea&bid=1798481531863">ACCEDER CON OFERTA DE LANZAMIENTO <span aria-hidden="true">→</span></a>
       </section>
     </main>
     <SiteFooter />
