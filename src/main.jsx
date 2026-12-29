@@ -187,6 +187,7 @@ function OfferPage() {
         <p className="course-label offer-page-label"><span className="dot" /> Oferta de lanzamiento</p>
         <h1 id="second-offer-title">CURSO ONLINE DE<br />FABRICACIÓN DE LETREROS</h1>
         <p className="offer-page-subtitle"><strong>Aprende a fabricar, armar e iluminar tus propios letreros y comienza a desarrollar nuevas oportunidades de negocio.</strong></p>
+        <a className="cta offer-buy" href="https://pay.hotmart.com/J108980714M?off=80j43lea&bid=1798481531863">Comprar aquí <span aria-hidden="true">→</span></a>
       </section>
     </main>
     <SiteFooter />

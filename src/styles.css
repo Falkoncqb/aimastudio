@@ -151,3 +151,6 @@
 .offer-intro h1{margin:0 auto;color:#fff;font-family:Impact,'Arial Black',sans-serif;font-size:clamp(32px,5.8vw,64px);font-weight:900;line-height:1.02;letter-spacing:-.025em;text-wrap:balance;text-shadow:0 3px 0 #171717}
 .offer-page-subtitle{max-width:680px;margin:22px auto 0;color:#f7f7f5;font-family:'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif;font-size:clamp(16px,2.6vw,22px);font-weight:650;line-height:1.55;text-wrap:balance}
 @media(max-width:600px){.offer-page{padding:0 0 38px}.offer-photo.title-effect{margin-bottom:18px}.offer-photo img{width:min(100%,300px)}.offer-page-subtitle{margin-top:16px}}
+
+/* Botón de compra de la segunda página. */
+.offer-buy.cta{width:min(100%,530px);margin:26px auto 0;text-decoration:none}
