@@ -127,3 +127,8 @@
   .instagram-video{width:min(100%,380px);max-width:100%;margin-inline:auto;container-type:inline-size;gap:6px}
   .instagram-video iframe{width:100%;margin-inline:auto;aspect-ratio:auto;min-height:0;height:calc(125vw - 40px + 212px);height:calc(125cqw + 212px);background:transparent}
 }
+
+/* Fotografía vertical: conserva al fabricante y los letreros dentro del encuadre. */
+.project-example .example-image{height:auto;min-height:0;aspect-ratio:4/3;object-position:center 58%;align-self:stretch}
+.project-example .text-link{display:inline-block;line-height:1.5}
+@media(max-width:600px){.project-example .example-image{aspect-ratio:4/5;height:auto;object-position:center 58%}}

@@ -163,6 +163,14 @@ function App() {
           </div>
         ))}
       </section>
+      <section className="example project-example" aria-labelledby="project-heading">
+        <img className="example-image" src={mediaUrl('proximo-proyecto.jpg')} alt="Fabricante de letreros junto a letras volumétricas iluminadas en el taller de Aima Studio" loading="lazy" />
+        <div className="example-copy">
+          <h2 id="project-heading">Tu próximo proyecto puede comenzar aquí.</h2>
+          <p>No importa si estás comenzando desde cero o si ya tienes una empresa publicitaria. Aprender nuevas técnicas y ampliar tus conocimientos puede abrirte nuevas oportunidades.</p>
+          <a href="#inscripcion" className="text-link">Da el siguiente paso y comienza a fabricar tus propios letreros. <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
     </main>
     <SiteFooter />
   </>;
