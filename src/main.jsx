@@ -182,7 +182,7 @@ function OfferPage() {
     <main className="offer-page" aria-labelledby="second-offer-title">
       <section className="offer-intro">
         <div className="title-effect offer-photo">
-          <img src={mediaUrl('oferta-curso.jpg')} alt="Daniel Medina fabricando una letra volumétrica en su taller" width="768" height="1338" />
+          <img src={mediaUrl('oferta-curso.png')} alt="Daniel Medina fabricando una letra volumétrica en su taller" width="560" height="733" />
         </div>
         <p className="course-label offer-page-label"><span className="dot" /> Oferta de lanzamiento</p>
         <h1 id="second-offer-title">CURSO ONLINE DE<br />FABRICACIÓN DE LETREROS</h1>

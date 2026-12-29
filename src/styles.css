@@ -141,13 +141,13 @@
 @media(max-width:600px){.founder{margin-bottom:38px}.founder-title{gap:9px}}
 
 /* Segunda página: presentación de la oferta tras validar el formulario. */
-.offer-page{width:min(100% - 32px,840px);min-height:calc(100vh - 190px);text-align:center;padding:5px 0 52px}
+.offer-page{overflow-x:clip;width:min(100% - 32px,840px);min-height:calc(100vh - 190px);text-align:center;padding:5px 0 52px}
 .offer-intro{max-width:760px;margin:auto}
-.offer-photo.title-effect{width:min(100%,450px);margin:0 auto 28px;display:grid;place-items:center;transform:none;padding:12px 0;isolation:isolate}
+.offer-photo.title-effect{width:min(100%,450px);margin:0 auto 18px;display:grid;place-items:center;transform:none;padding:0;isolation:isolate}
 .offer-photo.title-effect::before{inset:-4% -2% -4%;filter:blur(14px);transform:rotate(-3deg) scaleX(1.03);opacity:1}
 .offer-photo.title-effect::after{top:12%;height:76%;left:0;right:0;opacity:.65}
-.offer-photo img{display:block;width:min(68%,280px);height:auto;border-radius:12px;box-shadow:0 10px 40px #0006;object-fit:contain}
+.offer-photo img{display:block;width:min(100%,350px);height:auto;border-radius:0;box-shadow:none;object-fit:contain}
 .offer-page-label{margin:0 0 13px;color:var(--yellow);font-size:clamp(13px,2.4vw,17px);letter-spacing:.17em}
 .offer-intro h1{margin:0 auto;color:#fff;font-family:Impact,'Arial Black',sans-serif;font-size:clamp(32px,5.8vw,64px);font-weight:900;line-height:1.02;letter-spacing:-.025em;text-wrap:balance;text-shadow:0 3px 0 #171717}
 .offer-page-subtitle{max-width:680px;margin:22px auto 0;color:#f7f7f5;font-family:'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif;font-size:clamp(16px,2.6vw,22px);font-weight:650;line-height:1.55;text-wrap:balance}
-@media(max-width:600px){.offer-page{padding:0 0 38px}.offer-photo.title-effect{margin-bottom:22px}.offer-photo img{width:min(76%,260px)}.offer-page-subtitle{margin-top:16px}}
+@media(max-width:600px){.offer-page{padding:0 0 38px}.offer-photo.title-effect{margin-bottom:18px}.offer-photo img{width:min(100%,300px)}.offer-page-subtitle{margin-top:16px}}
