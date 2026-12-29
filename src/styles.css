@@ -154,3 +154,8 @@
 
 /* Botón de compra de la segunda página. */
 .offer-buy.cta{width:min(100%,530px);margin:26px auto 0;text-decoration:none}
+
+/* Recorte visual de la mesa: la fotografía original permanece intacta. */
+.offer-cutout{width:min(100%,350px);aspect-ratio:560/480;overflow:hidden}
+.offer-photo .offer-cutout img{width:100%;height:auto;clip-path:polygon(0.00% 0.00%,89.11% 0.00%,89.11% 42.97%,87.14% 46.38%,83.75% 48.16%,78.04% 50.07%,76.79% 51.71%,73.04% 51.84%,70.00% 53.34%,67.32% 54.30%,66.79% 56.62%,55.18% 58.25%,50.36% 50.75%,29.29% 53.75%,26.07% 62.48%,12.32% 64.80%,10.54% 62.62%,11.07% 59.35%,9.46% 58.94%,8.57% 58.66%,9.11% 56.48%,9.64% 53.34%,0.00% 53.21%);display:block}
+@media(max-width:600px){.offer-cutout{width:min(100%,300px)}}
