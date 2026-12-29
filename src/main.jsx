@@ -50,6 +50,7 @@ function LeadForm() {
         {touched[field.key] && errors[field.key] && <p className="error" id={`error-${field.key}`}>{errors[field.key]}</p>}
       </div>)}
       <button type="submit" className="cta">Acceder al curso <span aria-hidden="true">→</span></button>
+      <p className="lifetime-access">Acceso para siempre</p>
     </form>}
   </section>;
 }

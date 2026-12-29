@@ -97,3 +97,6 @@
 .terms-content p{font-size:15px;line-height:1.65;color:#dadada;margin:0 0 24px}
 .terms-close.cta{max-width:200px;margin:24px auto 0;height:48px}
 @media(max-width:480px){.terms-content{padding:22px}.footer-separator{margin-inline:3px}.terms-link{margin-top:6px}}
+
+/* Acceso permanente al curso. */
+.lifetime-access{color:#fff;text-align:center;font-size:14px;font-weight:600;line-height:1.5;margin:12px 0 0}
