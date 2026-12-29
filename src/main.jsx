@@ -60,7 +60,7 @@ function SiteFooter() {
   function closeTerms() { termsDialog.current?.close(); }
   return <>
     <footer>
-      Aima Studio · Fabricación de letreros <span className="footer-credit">· Sitio web diseñado por <a href="https://fusionia.cl/" target="_blank" rel="noopener noreferrer">Fusionia.cl</a> <span className="footer-separator" aria-hidden="true">·</span> <button type="button" className="terms-link" onClick={openTerms} aria-haspopup="dialog">Términos y condiciones</button></span>
+      Aima Studio · Fabricación de letreros <span className="footer-credit">· Sitio web diseñado por <a href="https://fusionia.cl/" target="_blank" rel="noopener noreferrer">Fusionia.cl</a> <span className="footer-separator" aria-hidden="true">·</span> <span className="footer-actions"><button type="button" className="terms-link" onClick={openTerms} aria-haspopup="dialog">Términos y condiciones</button> <a className="footer-instagram" href="https://www.instagram.com/its.dany.medina/reels/" target="_blank" rel="noopener noreferrer" aria-label="Sígueme en Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg><span>Sígueme</span></a></span></span>
     </footer>
     <dialog ref={termsDialog} className="terms-dialog" aria-labelledby="terms-title" onClick={(event) => { if (event.target === event.currentTarget) closeTerms(); }}>
       <div className="terms-content">

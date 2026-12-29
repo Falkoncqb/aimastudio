@@ -107,3 +107,10 @@
 /* Permite que el distintivo sobresalga sin perder las esquinas del video. */
 .conversion-layout .video-stage{overflow:visible}
 .conversion-layout .video-stage video{border-radius:inherit}
+
+/* Perfil de Instagram junto a los términos, con adaptación a pantallas pequeñas. */
+.footer-actions{display:inline-flex;align-items:center;gap:12px;vertical-align:middle;white-space:nowrap;margin-block:4px}
+.footer-actions .terms-link{margin-top:0}
+.footer-credit .footer-instagram{display:inline-flex;align-items:center;gap:5px;color:#fff;font-weight:700;text-decoration:none}
+.footer-instagram svg{flex-shrink:0;color:var(--yellow)}
+.footer-credit .footer-instagram:hover{color:var(--yellow);text-decoration:underline}
