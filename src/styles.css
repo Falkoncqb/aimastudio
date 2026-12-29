@@ -121,4 +121,8 @@
 .instagram-video iframe{display:block;width:100%;height:auto;aspect-ratio:9/19;min-height:540px;border:0;border-radius:12px;background:#303030}
 .instagram-video a{color:#fff;font-size:13px;font-weight:600;text-underline-offset:3px}
 .instagram-video a:hover{color:var(--yellow)}
-@media(max-width:700px){.instagram-videos{grid-template-columns:1fr;gap:24px;margin-bottom:36px}}
+@media(max-width:700px){
+  .instagram-videos{grid-template-columns:minmax(0,1fr);justify-items:center;gap:12px;margin:0 auto 28px}
+  .instagram-video{width:min(100%,380px);max-width:100%;margin-inline:auto;container-type:inline-size;gap:6px}
+  .instagram-video iframe{width:100%;margin-inline:auto;aspect-ratio:auto;min-height:0;height:calc(125vw - 40px + 212px);height:calc(125cqw + 212px);background:transparent}
+}
