@@ -124,6 +124,20 @@ function App() {
       <div className="final-cta">
         <a className="cta" href="#inscripcion">Acceder al curso con precio de oferta YA! <span aria-hidden="true">→</span></a>
       </div>
+      <section className="instagram-videos" aria-label="Videos de Instagram">
+        {['DepbhTnpHcs', 'DYkJ9KzpvdT'].map((postId, index) => (
+          <div className="instagram-video" key={postId}>
+            <iframe
+              src={`https://www.instagram.com/p/${postId}/embed/`}
+              title={`Video de Instagram ${index + 1}`}
+              loading="lazy"
+              allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+              allowFullScreen
+            />
+            <a href={`https://www.instagram.com/p/${postId}/`} target="_blank" rel="noopener noreferrer">Ver en Instagram</a>
+          </div>
+        ))}
+      </section>
     </main>
     <SiteFooter />
   </>;
